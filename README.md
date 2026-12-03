@@ -34,12 +34,14 @@
   <img src="https://skillicons.dev/icons?i=py,java,cpp,ts,react,nextjs,tailwind,flutter,nodejs,nestjs,spring,fastapi,postgres,mongodb,pytorch,docker,aws&perline=17" alt="Python, Java, C++, TypeScript, React, Next.js, Tailwind, Flutter, Node.js, NestJS, Spring, FastAPI, PostgreSQL, MongoDB, PyTorch, Docker, AWS" />
 </p>
 
-### GitHub at a glance
+<!--  ### GitHub at a glance
 
 <p align="center">
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=Raghuram1784&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&hide_title=true&bg_color=111F36&icon_color=C7A261&text_color=F1E5D2&ring_color=C7A261&rank_icon=github" alt="GitHub stats" />
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raghuram1784&layout=compact&langs_count=6&hide_border=true&hide_title=true&bg_color=111F36&text_color=F1E5D2" alt="Top languages" />
 </p>
+-->
+
 
 <!-- <details>
 <summary><b>My journey</b></summary>
